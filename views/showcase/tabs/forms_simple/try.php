@@ -5,9 +5,7 @@ use humhub\modules\content\widgets\richtext\RichTextField;
 use humhub\modules\user\widgets\UserPickerField;
 use humhub\widgets\modal\ModalButton;
 
-if (!isset($model)) {
-    $model = new \humhub\modules\devtools\models\TestModel();
-}
+$model ??= new \humhub\modules\devtools\models\TestModel();
 
 /** @var $model \humhub\modules\devtools\models\TestModel */
 

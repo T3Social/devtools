@@ -5,6 +5,7 @@ Changelog
 ---------------------
 - Enh #33: Changes for HumHub version 1.18 by rector
 - Enh #36: Migration to Bootstrap 5 for HumHub 1.18
+- Enh: Automated code refactoring for HumHub 1.18 using Rector
 
 0.4.1 (unreleased)
 ---------------------

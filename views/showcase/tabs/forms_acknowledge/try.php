@@ -6,9 +6,7 @@ use humhub\widgets\bootstrap\Button;
 use humhub\widgets\form\ActiveForm;
 
 
-if (!isset($model)) {
-    $model = new \humhub\modules\devtools\models\TestModel();
-}
+$model ??= new \humhub\modules\devtools\models\TestModel();
 
 /** @var $model \humhub\modules\devtools\models\TestModel */
 
